@@ -3,7 +3,7 @@
 
 Currently making observability simpler, faster, and more fun in Go.
 
-phi agent: https://pulseaiclub.github.io/
+phi agent: https://usephiagent.com
 
 
 [![GitHub Roast 评分卡](https://ghfind.com/api/card/mini/yumosx?variant=radar&theme=light&lang=zh)](https://ghfind.com/u/yumosx?ref=badge)
